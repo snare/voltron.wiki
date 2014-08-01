@@ -71,9 +71,9 @@ An error response:
     }
 
 
-## Request types
+## Requests
 
-The following request types are defined in the core API:
+The following requests are defined in the core API:
 
 1. [Version](#version)
 2. [Wait](#wait)
@@ -403,7 +403,7 @@ XXX: Not implemented yet
 
     {
         "type":         "request",
-        "request":      "list_breakpoints",
+        "request":      "breakpoints",
         "data": {
             "target_id":    0
         }
