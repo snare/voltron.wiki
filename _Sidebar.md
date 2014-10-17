@@ -1,6 +1,3 @@
-Voltron
-=======
-
 * [Configuration](Configuration)
 * [Layout automation](Layout_automation)
 * [Tests](Tests)
