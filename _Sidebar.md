@@ -3,7 +3,7 @@
 * [Layout automation](Layout-automation)
 * [Tests](Tests)
 * [Extending Voltron](Extending)
-    * [Plugin architecture](Plugin-architecture) page.
+    * [Plugin architecture](Plugin-architecture)
     * [View plugins](Building-view-plugins) 
     * [API plugins](Building-API-plugins) 
     * [Web plugins](Building-web-plugins) 
