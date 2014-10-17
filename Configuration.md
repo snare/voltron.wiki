@@ -2,16 +2,13 @@
 
 Voltron uses a JSON file for configuration, located at `~/.voltron/config`. There is a set of configuration defaults included in the package (`voltron/config/default.cfg`), and a sample config (`/voltron/config/sample.cfg`).
 
-The config is laid out in 5 sections: `general`, `server`, `client`, `view` and `console`.
+The config is laid out the following sections:
 
     {
         "general": {
 
         },
         "server": {
-
-        },
-        "client": {
 
         },
         "view": {
@@ -30,9 +27,20 @@ This section contains options that effect the operation of the entire package.
 
 ### Debug logging
 
-`debug_logging` - if `true`, debug logging is enabled package-wide. 
+    {
+        "general": {
+            "debug_logging": true
+        }
+    }
 
-XXX: more detail about debug logging
+If debug logging is enabled, the following files are created in `~/.voltron/`:
+
+* `voltron_debugger.log`
+* `voltron_main.log`
+
+`voltron_debugger.log` contains logging from Voltron's backend running in the debugger host.
+
+`voltron_main.log` contains logging from Voltron's frontend (ie. views).
 
 ## Server configuration
 
@@ -70,3 +78,9 @@ Configuration settings are applied in the following order:
 5. command line args
 
 Each configuration level is added to the previous level, and only the options specified in this level override the previous level.
+
+See `default.cfg` for an example.
+
+## Console configuration
+
+TBC. Console doesn't work at the moment.
