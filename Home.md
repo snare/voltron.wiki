@@ -7,6 +7,7 @@ This is the Voltron wiki.
 
 See the [readme](https://github.com/snare/voltron/blob/master/README.md) for a quick start.
 
+* [Home](Home)
 * [Configuration](Configuration)
 * [Layout automation](Layout-automation)
 * [Tests](Tests)

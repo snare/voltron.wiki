@@ -1,3 +1,4 @@
+* [Home](Home)
 * [Configuration](Configuration)
 * [Layout automation](Layout-automation)
 * [Tests](Tests)
