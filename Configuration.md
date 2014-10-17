@@ -42,9 +42,16 @@ The `server` section contains options that effect only the server component of V
 
 Voltron supports 3 different listeners that can be used to communicate with the server back end - a UNIX domain socket, a TCP socket and an HTTP web server.
 
+    "server": {
+        "listen": {
+            "tcp":      ["127.0.0.1", 4444],
+            "http":     ["127.0.0.1", 5555]
+        }
+    }
+
 ## View configuration
 
-A sample configuration file is included in the repo. Copy it to `~/.voltron/config` and mess with it and you should get the idea. Header and footer positions, visbility and colours are configurable along with other view-specific items (e.g. colours for labels and values in the register view).
+Voltron's built-in terminal views can be customised quite a bit with configuration. Header and footer positions, visbility and colours are configurable along with other view-specific items (e.g. colours for labels and values in the register view).
 
 In the example config at the top level, the `all_views` section sets up a base configuration to apply to all views. Each view can be configured individually overriding these settings. For example, the `stack_view` section in the example config overrides a number of these settings to reposition the title and info labels. The `register_view` section in the example config contains some settings overriding the default colours for the register view. Have a look at the source for other items in `format_defaults` that can be overridden in this section of the config.
 
@@ -54,10 +61,10 @@ There is also support for named view configurations for each type. The example c
 
 Some options specified in the configuration file can also be overridden by command line arguments. At this stage, just the show/hide header/footer options.
 
-So the resulting order of precedence for view configuration is:
+Configuration settings are applied in the following order:
 
 1. defaults in defaults.cfg
-2. "all_views" config
+2. `all_views` config
 3. view-specific config
 4. named view config
 5. command line args
