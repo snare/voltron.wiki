@@ -1,15 +1,12 @@
 # Extending Voltron
 
-[Plugin architecture](Plugin-architecture)
+Voltron is designed to be extensible. It's probably best to start with the [Plugin architecture](Plugin-architecture) page.
 
-[Building debugger adaptor plugins](Building-debugger-adaptor-plugins) 
+After that, read the relevant page for the type of plugin you want to build:
 
-[Building API plugins](Building-API-plugins) 
+1. [View plugins](Building-view-plugins) 
+2. [API plugins](Building-API-plugins) 
+3. [Web plugins](Building-web-plugins) 
+4. [Debugger adaptor plugins](Building-debugger-adaptor-plugins) 
 
-[Building view plugins](Building-view-plugins) 
-
-[Building web plugins](Building-web-plugins) 
-
-[Building custom clients](Building-custom-clients)
-
-[JSON API reference](JSON-API-reference)
+Or if you want to build a custom client that talks to the JSON API, read the [JSON API reference](JSON-API-reference).

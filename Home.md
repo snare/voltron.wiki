@@ -1,6 +1,19 @@
-# Voltron
+Voltron
+=======
 
-Voltron is a debugger thingy.
+Voltron is an extensible debugger UI for LLDB and GDB.
 
-The info on this wiki relates to the new version on the `lionforce` branch.
+This is the Voltron wiki.
 
+See the [readme](https://github.com/snare/voltron/blob/master/README.md) for a quick start.
+
+* [Configuration](Configuration)
+* [Layout automation](Layout_automation)
+* [Tests](Tests)
+* [Extending Voltron](Extending)
+    * [Plugin architecture](Plugin-architecture) page.
+    * [View plugins](Building-view-plugins) 
+    * [API plugins](Building-API-plugins) 
+    * [Web plugins](Building-web-plugins) 
+    * [Debugger adaptor plugins](Building-debugger-adaptor-plugins) 
+    * [JSON API reference](JSON-API-reference).

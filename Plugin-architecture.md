@@ -6,11 +6,11 @@ Voltron uses a plugin architecture for implementing debugger host suppprt, API m
 
 There are four types of plugins supported in Voltron.
 
-### Debugger adaptor plugins
+### View plugins
 
-Debugger adaptor plugins implement the majority of the support for a given debugger host platform. There are two core debugger adaptor plugins included with Voltron which provide support for LLDB and GDB. These plugins both implement a common set of methods that are used by the core API plugins. If you want to add support for a new debugger host, you'll need to look at the code for one of these plugins in `voltron/plugins/debugger/{dbg_lldb|dbg_gdb}.py` and implement the same methods. They are reasonably well-documented and should provide a reasonable starting point.
+View plugins provide views that can be run from the `voltron` command-line entry point. Typically these are, as are the included views, terminal-based. These plugins define a view class, which is instantiated and run by the command-line entry point program. See the included views in `voltron/plugins/views/*.py`.
 
-More information on building API plugins can be found [here](Building-debugger-adaptor-plugins).
+More information on building view plugins can be found [here](Building-view-plugins).
 
 ### API plugins
 
@@ -18,17 +18,17 @@ API plugins implement an API method which is accessible via the various configur
 
 More information on building API plugins can be found [here](Building-API-plugins).
 
-### View plugins
-
-View plugins provide views that can be run from the `voltron` command-line entry point. Typically these are, as are the included views, terminal-based. These plugins define a view class, which is instantiated and run by the command-line entry point program. See the included views in `voltron/plugins/views/*.py`.
-
-More information on building API plugins can be found [here](Building-view-plugins).
-
 ### Web plugins
 
 Web plugins provide views or other features that are accessible via the embedded CherryPy web server. They typically define a Flask app or just provide a directory of static which is served by the embedded web server, and use JavaScript to talk to the API back end. No web plugins are included in the core at the moment, but see the `examples` directory.
 
-More information on building API plugins can be found [here](Building-web-plugins).
+More information on building web plugins can be found [here](Building-web-plugins).
+
+### Debugger adaptor plugins
+
+Debugger adaptor plugins implement the majority of the support for a given debugger host platform. There are two core debugger adaptor plugins included with Voltron which provide support for LLDB and GDB. These plugins both implement a common set of methods that are used by the core API plugins. If you want to add support for a new debugger host, you'll need to look at the code for one of these plugins in `voltron/plugins/debugger/{dbg_lldb|dbg_gdb}.py` and implement the same methods. They are reasonably well-documented and should provide a reasonable starting point.
+
+More information on building debugger adaptor plugins can be found [here](Building-debugger-adaptor-plugins).
 
 ## Anatomy of a plugin
 
