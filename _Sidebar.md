@@ -1,5 +1,5 @@
 * [Configuration](Configuration)
-* [Layout automation](Layout_automation)
+* [Layout automation](Layout-automation)
 * [Tests](Tests)
 * [Extending Voltron](Extending)
     * [Plugin architecture](Plugin-architecture) page.
