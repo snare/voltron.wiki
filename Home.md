@@ -18,3 +18,4 @@ See the [readme](https://github.com/snare/voltron/blob/master/README.md) for a q
     * [Web plugins](Building-web-plugins) 
     * [Debugger adaptor plugins](Building-debugger-adaptor-plugins) 
     * [JSON API reference](JSON-API-reference).
+* [Installing on Ubuntu](Voltron-on-Ubuntu-14.04-with-GDB)
