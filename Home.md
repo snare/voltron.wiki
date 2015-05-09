@@ -16,7 +16,8 @@ See the [readme](https://github.com/snare/voltron/blob/master/README.md) for a q
     * [Plugin architecture](Plugin-architecture)
     * [View plugins](Building-view-plugins) 
     * [API plugins](Building-API-plugins) 
-    * [Web plugins](Building-web-plugins) 
+    * [Web plugins](Building-web-plugins)
+    * [Command plugins](Building-command-plugins)
     * [Debugger adaptor plugins](Building-debugger-adaptor-plugins) 
     * [JSON API reference](JSON-API-reference).
 * [Installing on Ubuntu](Voltron-on-Ubuntu-14.04-with-GDB)
