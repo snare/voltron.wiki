@@ -5,6 +5,8 @@ Voltron is an extensible debugger UI for LLDB and GDB.
 
 This is the Voltron wiki.
 
+**Note 26/12/2015: this information is slightly out of date. I'll update it soon.**
+
 See the [readme](https://github.com/snare/voltron/blob/master/README.md) for a quick start.
 
 * [Home](Home)
