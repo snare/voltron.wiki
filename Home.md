@@ -11,6 +11,7 @@ See the [readme](https://github.com/snare/voltron/blob/master/README.md) for a q
 
 * [Home](Home)
 * [Configuration](Configuration)
+* [Web Interface](Web Interface)
 * [Layout automation](Layout-automation)
 * [Tests](Tests)
 * [Troubleshooting](Troubleshooting)
