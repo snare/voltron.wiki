@@ -5,6 +5,7 @@ This is the Voltron wiki.
 * [Home](Home)
 * [Quick Start](https://github.com/snare/voltron/blob/master/README.md#quick-start)
 * [Configuration](Configuration)
+* [Screenshots](Screenshots)
 * [Web Interface](Web Interface)
 * [Layout automation](Layout-automation)
 * [Tests](Tests)
