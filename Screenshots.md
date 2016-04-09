@@ -1,8 +1,12 @@
 ### LLDB
 
-Voltron with LLDB in iTerm panes
+Voltron with LLDB in iTerm panes, snare style.
 
 ![lldb](http://i.imgur.com/p3XcagJ.png)
+
+Very basic setup with LLDB and a register view in separate iTerm windows.
+
+![lldb_basic](http://i.imgur.com/XoeeLIT.png)
 
 ### WinDbg
 
