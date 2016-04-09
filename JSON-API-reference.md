@@ -1,6 +1,6 @@
 # JSON API
 
-Voltron clients communicate with the back end by means of a JSON API which is exposed over a UNIX domain socket (`~/.voltron/voltron.sock`), and optionally a TCP socket and HTTP server. All of these methods expose the same API.
+Voltron clients communicate with the back end by means of an HTTP/JSON API which is exposed over a UNIX domain socket (`~/.voltron/voltron.sock`), and/or a TCP socket.
 
 ## API messages
 
@@ -70,25 +70,54 @@ An error response:
         }
     }
 
+### Blocking
+
+Requests may also specify a `block` parameter. Some debugger hosts support asynchronous requests (LLDB) and some only support synchronous requests (GDB). This capability is indicated by the `capabilities` field returned in a `version` response. If `block` is true, the request will be deferred until the next time the debugger stops (for example, until the user steps over another instruction, or until the user interrupts the debugger or a breakpoint is hit if the inferior is currently running). The debugger then processes any blocking requests on its main thread, and the response will be sent.
+
+The request may also specify a `timeout` parameter for blocking requests. This defaults to 30 seconds if not specified. If `block` is true, the HTTP server will block until either the request has been processed, or the timeout is hit. 
+If the request times out, an error response will be returned. If the request is fulfilled, the appropriate response will be returned.
+
+Here is an example of a blocking request with a timeout of 10 seconds:
+
+    {
+        "type":         "request",
+        "request":      "registers",
+        "block": true,
+        "timeout": 10,
+        "data": {
+            "target_id":0
+        }
+    }
+
+If the timeout is hit, an error response like this is sent:
+
+    {
+        "type": "response",
+        "status": "error",
+        "data": {
+            "message": "The request timed out",
+            "code": 4100
+        }
+    }
+
+Voltron's built-in views support both asynchronous and blocking methods, which means that they can update immediately upon connecting to LLDB, or wait until the debugger is stepped for GDB (so we don't crash GDB by poking at the inferior from a background thread). Have a look at them for examples of how to support both methods.
 
 ## Requests
 
 The following requests are defined in the core API:
 
 1. [Version](#version)
-2. [Wait](#wait)
-3. [State](#state)
-4. [Targets](#targets)
-5. [Registers](#registers)
-6. [Memory](#memory)
-7. [Stack](#stack)
-8. [Disassemble](#disassemble)
-9. [Command](#command)
-10. [Backtrace](#backtrace)
-11. [Breakpoints](#breakpoints)
-12. [Connect FD](#connect_fd)
+2. [State](#state)
+3. [Targets](#targets)
+4. [Registers](#registers)
+5. [Memory](#memory)
+6. [Stack](#stack)
+7. [Disassemble](#disassemble)
+8. [Command](#command)
+9. [Backtrace](#backtrace)
+10. [Breakpoints](#breakpoints)
 
-All requests (except `wait`) can return a busy error if the debugger is busy and unable to respond.
+All requests may return a busy error if the debugger is busy and unable to respond.
 
 ## <a name="version"/>Version
 
@@ -110,47 +139,6 @@ Get the API and debugger host version.
             "api_version":  1.0,
             "host_version": "lldb-something"
         }
-    }
-
-## <a name="wait"/>Wait
-
-Block until one of the requested state changes occurs or the timeout is up, in which case it will return an error.
-
-### Request
-
-    {
-        "type":         "request",
-        "request":      "wait",
-        "data" {
-            "state_changes": [
-                "stopped"
-            ],
-            "timeout":  10
-        }
-    }
-
-`state_changes` - an array of state changes to wait for. Currently only "stopped" is supported. Optional. Default is `["stopped"]`.
-`timeout` - timeout value after which the server will return an error response. Optional. Default is block indefinitely.
-
-### Success response
-
-    {
-        "type":         "response",
-        "status":       "success",
-        "data": {
-            "state":    "stopped"
-        }
-    }
-
-### Error response if the timeout is reached
-
-    {
-        "type": "response",
-        "status": "error",
-        "data": {
-            "message": "The request timed out",
-            "code": 4100
-        },
     }
 
 ## <a name="state"/>State
@@ -397,8 +385,6 @@ XXX: Not implemented yet
 
 Get a list of the breakpoints set in an inferior.
 
-XXX: Not implemented yet
-
 ### Request
 
     {
@@ -416,36 +402,21 @@ XXX: Not implemented yet
         "status":       "success",
         "data": {
             "breakpoints": [
-                {"address": 0xffffff8012341234, "enabled": true}
+                {
+                    "id":           1,
+                    "enabled":      True,
+                    "one_shot":     False,
+                    "hit_count":    5,
+                    "locations": [
+                        {
+                            "address":  0x100000cf0,
+                            "name":     "main"
+                        }
+                    ]
+                }
             ]
+
         }
-    }
-
-## <a name="connect_fd"/>Connect FD
-
-This is a special request that connects this client session directly to a file descriptor belonging to the inferior.
-
-Once the response has been sent the socket will be connected to the file descriptor. Once a session is connected to an fd, it cannot be disconnected without closing the socket.
-
-If the request fails, an error response will be sent to the client.
-
-XXX: Not implemented yet
-
-### Request
-
-    {
-        "type":         "request",
-        "request":      "connect_fd",
-        "data": {
-            "fd": 0
-        }
-    }
-
-### Response
-
-    {
-        "type":         "response",
-        "status":       "success"
     }
 
 # Errors

@@ -1,15 +1,11 @@
 # Building web plugins
 
-Enable the web server in the [config](Configuration) like this:
+**Update:** the `angularview` example is broken at the moment since the API rewrite.
 
-    "server": {
-        "listen": {
-            "http":     ["127.0.0.1", 5555]
-        }
-    }
+Probably just look at the [JSON API reference](JSON-API-reference) and install [voltron-web](https://github.com/snare/voltron-web) to get started.
 
-See `examples/angularview` for a sample implementation.
+The documentation for [building view plugins](Building-view-plugins) should also be helpful.
 
-Eventually more of this will be included in server-side content for including in custom web views.
+The `angularview` example's Python code should still be good as an example of how to get loaded by Voltron as a web plugin.
 
-XXX: more infoz
+XXX: fix this

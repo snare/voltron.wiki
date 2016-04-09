@@ -1,5 +1,7 @@
 * [Home](Home)
+* [Quick Start](https://github.com/snare/voltron/blob/master/README.md#quick-start)
 * [Configuration](Configuration)
+* [Web Interface](Web Interface)
 * [Layout automation](Layout-automation)
 * [Tests](Tests)
 * [Troubleshooting](Troubleshooting)
@@ -11,4 +13,5 @@
     * [Command plugins](Building-command-plugins)
     * [Debugger adaptor plugins](Building-debugger-adaptor-plugins) 
     * [JSON API reference](JSON-API-reference).
-* [Installing on Ubuntu](Voltron-on-Ubuntu-14.04-with-GDB)
+* [Installing on Ubuntu](Voltron-on-Ubuntu-with-GDB)
+* [WinDbg Support](WinDbg)

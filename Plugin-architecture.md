@@ -20,9 +20,11 @@ More information on building API plugins can be found [here](Building-API-plugin
 
 ### Web plugins
 
-Web plugins provide views or other features that are accessible via the embedded CherryPy web server. They typically define a Flask app or just provide a directory of static which is served by the embedded web server, and use JavaScript to talk to the API back end. No web plugins are included in the core at the moment, but see the `examples` directory.
+Web plugins provide views or other features that are accessible via the embedded web server. They typically define a Flask app or just provide a directory of static which is served by the embedded web server, and use JavaScript to talk to the API back end. No web plugins are included in the core at the moment, but see the `examples` directory.
 
 More information on building web plugins can be found [here](Building-web-plugins).
+
+See also the [voltron-web](https://github.com/snare/voltron-web) package, which implements a basic web UI for Voltron that is useful for testing API requests. 
 
 ### Debugger adaptor plugins
 
