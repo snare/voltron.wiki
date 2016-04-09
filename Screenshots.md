@@ -14,4 +14,4 @@ Voltron with CDB (WinDbg) in ConEmu panes
 
 Voltron with VDB in ComEmu panes
 
-![windbg](http://i.imgur.com/xliel3L.png)
+![vdb](http://i.imgur.com/xliel3L.png)
