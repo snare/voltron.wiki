@@ -1,6 +1,6 @@
 # Voltron configuration
 
-Voltron uses a JSON file for configuration, located at `~/.voltron/config`. There is a set of configuration defaults included in the package (`voltron/config/default.cfg`), and a sample config (`/voltron/config/sample.cfg`).
+Voltron uses a JSON or file for configuration, located at `~/.voltron/config`. There is a set of configuration defaults included in the package (`voltron/config/default.cfg`), and a sample config (`/voltron/config/sample.cfg`).
 
 The config is laid out the following sections:
 
@@ -48,16 +48,26 @@ The `server` section contains options that effect only the server component of V
 
 ### Listeners
 
-Voltron supports 3 different listeners that can be used to communicate with the server back end - a UNIX domain socket, a TCP socket and an HTTP web server.
+Voltron can listen on a TCP port and/or a UNIX domain socket:
 
     "server": {
         "listen": {
-            "tcp":      ["127.0.0.1", 4444],
-            "http":     ["127.0.0.1", 5555]
+            "domain":   "~/.voltron/sock",
+            "tcp":      ["127.0.0.1", 5555]
         }
     }
 
+If you change the port or file the server listens on you'll also need to change the `api_url` field in the view configuration below.
+
 ## View configuration
+
+The views connect to the server via the URL specified in the `api_url` field:
+
+    "view": {
+        "api_url": "http://localhost:5555/api/request"
+    }
+
+If you've changed the server's listener config, you'll need to change the view's `api_url` field to match.
 
 Voltron's built-in terminal views can be customised quite a bit with configuration. Header and footer positions, visbility and colours are configurable along with other view-specific items (e.g. colours for labels and values in the register view).
 
@@ -80,7 +90,3 @@ Configuration settings are applied in the following order:
 Each configuration level is added to the previous level, and only the options specified in this level override the previous level.
 
 See `default.cfg` for an example.
-
-## Console configuration
-
-TBC. Console doesn't work at the moment.
