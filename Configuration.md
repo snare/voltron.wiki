@@ -35,12 +35,12 @@ This section contains options that effect the operation of the entire package.
 
 If debug logging is enabled, the following files are created in `~/.voltron/`:
 
-* `voltron_debugger.log`
-* `voltron_main.log`
+* `debugger.log`
+* `main.log`
 
-`voltron_debugger.log` contains logging from Voltron's backend running in the debugger host.
+`debugger.log` contains logging from Voltron's backend running in the debugger host.
 
-`voltron_main.log` contains logging from Voltron's frontend (ie. views).
+`main.log` contains logging from Voltron's frontend (ie. views).
 
 ## Server configuration
 
