@@ -1,3 +1,5 @@
+Before opening an issue, please reproduce your problem with the current source from GitHub. Then follow these steps:
+
 1. Enable debug logging by putting the following in `~/.voltron/config`:
 
     ```
