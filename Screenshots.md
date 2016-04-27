@@ -17,6 +17,12 @@ LLDB setup running in tmux panes (set up with [tmuxinator](Layout-automation)).
 
 ![lldb_tmux](http://i.imgur.com/kFe1hWV.png)
 
+### GDB
+
+Register view with `-i` option:
+
+![gdb_reg_info](http://i.imgur.com/uyb63hN.png)
+
 ### WinDbg
 
 Voltron with CDB (WinDbg) in ConEmu panes
