@@ -8,6 +8,7 @@ This is the Voltron wiki.
 * [Screenshots](Screenshots)
 * [Web Interface](Web Interface)
 * [Layout automation](Layout-automation)
+* [REPL client](REPL-Client)
 * [Tests](Tests)
 * [Troubleshooting](Troubleshooting)
 * [Extending Voltron](Extending)
