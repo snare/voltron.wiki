@@ -51,31 +51,31 @@ Or reading a range of bytes:
 
 Debugger commands can be executed using the call syntax:
 
-  >>> V("version")
-  u'lldb-350.0.21.3'
-  >>> print V("reg read")
-  General Purpose Registers:
-         rax = 0x0000000100000d20  inferior`main
-         rbx = 0x0000000000000000
-         rcx = 0x00007fff5fbff990
-         rdx = 0x00007fff5fbff890
-         rdi = 0x0000000000000001
-         rsi = 0x00007fff5fbff880
-         rbp = 0x00007fff5fbff870
-         rsp = 0x00007fff5fbff868
-          r8 = 0x0000000000000000
-          r9 = 0x00007fff7164b0c8  atexit_mutex + 24
-         r10 = 0x00000000ffffffff
-         r11 = 0xffffffff00000000
-         r12 = 0x0000000000000000
-         r13 = 0x0000000000000000
-         r14 = 0x0000000000000000
-         r15 = 0x0000000000000000
-         rip = 0x0000000100000d20  inferior`main
-      rflags = 0x0000000000000246
-          cs = 0x000000000000002b
-          fs = 0x0000000000000000
-          gs = 0x0000000000000000
+    >>> V("version")
+    u'lldb-350.0.21.3'
+    >>> print V("reg read")
+    General Purpose Registers:
+           rax = 0x0000000100000d20  inferior`main
+           rbx = 0x0000000000000000
+           rcx = 0x00007fff5fbff990
+           rdx = 0x00007fff5fbff890
+           rdi = 0x0000000000000001
+           rsi = 0x00007fff5fbff880
+           rbp = 0x00007fff5fbff870
+           rsp = 0x00007fff5fbff868
+            r8 = 0x0000000000000000
+            r9 = 0x00007fff7164b0c8  atexit_mutex + 24
+           r10 = 0x00000000ffffffff
+           r11 = 0xffffffff00000000
+           r12 = 0x0000000000000000
+           r13 = 0x0000000000000000
+           r14 = 0x0000000000000000
+           r15 = 0x0000000000000000
+           rip = 0x0000000100000d20  inferior`main
+        rflags = 0x0000000000000246
+            cs = 0x000000000000002b
+            fs = 0x0000000000000000
+            gs = 0x0000000000000000
 
 Other Voltron API requests can be performed using the `Client` class's `perform_request` method:
 
