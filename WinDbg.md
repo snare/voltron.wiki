@@ -30,4 +30,4 @@ Or launch CDB, load PyKD and init Voltron in one command:
 
 2. Make sure you've installed the PyKD Python wheel.
 
-3. You might need a `curses` module for Windows. `¯\_(ツ)_/¯`
+3. You will need [curses](http://www.lfd.uci.edu/~gohlke/pythonlibs/#curses) for Windows
