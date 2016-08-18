@@ -110,7 +110,7 @@ Create a virtual environment:
 
 Or, if you're using a Python installation that the `virtualenv` executable in your path does not belong to:
 
-    $ python -m virtualenv voltron_venv
+    $ /path/to/python -m virtualenv voltron_venv
 
 Install Voltron into the virtual environment:
 
