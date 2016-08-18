@@ -54,7 +54,9 @@ You're mostly on your own here. You can figure out which version of Python the d
     $ readelf -d `which gdb`|grep python
     0x0000000000000001 (NEEDED)             Shared library: [libpython3.4m.so.1.0]
 
-Then you'll need to install Voltron using that version of Python, wherever it lives.
+Then you'll need to install Voltron using that version of Python, wherever it lives:
+
+    $ /path/to/python -m pip install voltron [ --user ]
 
 ## Windows
 
