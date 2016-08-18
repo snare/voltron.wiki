@@ -4,6 +4,7 @@ This is the Voltron wiki.
 
 * [Home](Home)
 * [Quick Start](https://github.com/snare/voltron/blob/master/README.md#quick-start)
+* [Installation](Installation)
 * [Configuration](Configuration)
 * [Screenshots](Screenshots)
 * [Web Interface](Web Interface)
@@ -19,5 +20,4 @@ This is the Voltron wiki.
     * [Command plugins](Building-command-plugins)
     * [Debugger adaptor plugins](Building-debugger-adaptor-plugins) 
     * [JSON API reference](JSON-API-reference).
-* [Installing on Ubuntu](Voltron-on-Ubuntu-with-GDB)
 * [WinDbg Support](WinDbg)
