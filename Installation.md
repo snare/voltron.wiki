@@ -1,18 +1,14 @@
-The Voltron package and its dependencies must be installed somewhere the Python interpreter embedded in the debugger can find them. This can be one of the following locations:
+The Voltron package and its dependencies must be installed somewhere the Python interpreter embedded in the debugger can find them. Voltron includes an install script which will attempt to detect the supported debuggers that are installed on the system, and will install Voltron and its Python dependencies using the appropriate version of Python for each debugger.
 
-1. That Python installation's global `site-packages` directory
-2. The user's local `site-packages` directory for that version of Python
-3. A Python virtual environment linked to that version of Python
+To install with the install script, download the source and run it from the root level of the source tree:
 
-In the majority of cases, Voltron can simply be installed with `pip` either system-wide (option 1 above):
+    $ ./install.sh
 
-    $ [ sudo ] pip install voltron
+If you'd rather install to the user `site-packages` directory, pass the `-u` flag:
 
-Or in the user's home directory (option 2 above):
+    $ ./install.sh -u
 
-    $ pip install voltron --user
-
-On systems where there are multiple installations of Python, it may be slightly more complicated. See below for platform-specific instructions.
+This install script should cover the vast majority of use cases, but if it fails to install properly on your system (or you'd rather install manually) the following instructions are provided for each platform.
 
 ## macOS
 
