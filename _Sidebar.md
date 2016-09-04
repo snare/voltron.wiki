@@ -1,7 +1,7 @@
-* [Home](Home)
 * [Quick Start](https://github.com/snare/voltron/blob/master/README.md#quick-start)
 * [Installation](Installation)
 * [Configuration](Configuration)
+* [Views](Views)
 * [Screenshots](Screenshots)
 * [Web Interface](Web Interface)
 * [Layout automation](Layout-automation)
@@ -15,5 +15,4 @@
     * [Web plugins](Building-web-plugins)
     * [Command plugins](Building-command-plugins)
     * [Debugger adaptor plugins](Building-debugger-adaptor-plugins) 
-    * [JSON API reference](JSON-API-reference).
-* [WinDbg Support](WinDbg)
+    * [JSON API reference](JSON-API-reference)

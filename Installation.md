@@ -68,29 +68,29 @@ Voltron support for WinDbg is implemented by way of the [PyKD](https://pykd.code
 
 4. Install the PyKD Python wheel with pip:
 
-        $ pip install /path/to/pykd-0.3.0.38-py2-none-win_amd64.whl
+        $ pip install pykd-0.3.0.38-py2-none-win_amd64.whl
 
-5. Start WinDbg or CDB
+5. Install the [curses](http://www.lfd.uci.edu/~gohlke/pythonlibs/#curses) Python wheel:
 
-6. Load PyKD:
+        $ pip install curses-2.2-cp27-none-win_amd64.whl
+
+6. Start WinDbg or CDB
+
+7. Load PyKD:
     
         > .load C:\path\to\pykd.pyd
 
-7. Initialise Voltron:
+8. Initialise Voltron:
 
         > !py --global C:\path\to\voltron\entry.py
 
-8. Or launch CDB, load PyKD and init Voltron in one command:
+9. Or launch CDB, load PyKD and init Voltron in one command:
 
         > cdb -c '.load C:\pykd.pyd ; !py --global C:\Users\admin\voltron\voltron\entry.py' calc
 
 #### Troubleshooting
 
 1. Make sure you have the same bitness versions of Python and PyKD (possibly WinDbg but I don't think there's an option).
-
-2. Make sure you've installed the PyKD Python wheel.
-
-3. You will need [curses](http://www.lfd.uci.edu/~gohlke/pythonlibs/#curses) for Windows
 
 ### VDB
 
