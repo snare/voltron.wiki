@@ -204,5 +204,5 @@ The breakpoint view displays a consistent view of breakpoints across debuggers. 
 
 ### Examples
 
-![breakpoint](http://i.imgur.com/mjXM4d9.png)
+![breakpoint](http://i.imgur.com/zwRG8gn.png)
 
