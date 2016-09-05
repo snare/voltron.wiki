@@ -42,7 +42,7 @@ The register view displays the current values of the CPU registers at the time t
 
 The `-i` option provides additional information for the general registers. An ascii representation of the data is displayed, and any valid pointers discovered in registers are dereferenced.
 
-![registers_i](http://i.imgur.com/elsUXFD.png)
+![registers_i](http://i.imgur.com/WkIbdaO.png)
 
 Some extended registers can be displayed on x86 CPUs such as SSE (`-s`) and FPU registers (`-f`), with the `-G` option to suppress the display of the general registers.
 
