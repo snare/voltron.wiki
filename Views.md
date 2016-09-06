@@ -53,8 +53,6 @@ Some extended registers can be displayed on x86 CPUs such as SSE (`-s`) and FPU 
 
 The disassembly view displays disassembled code starting at the current instruction pointer. By default it utilises the debugger host's built in disassembly function, and then highlights the output with a Pygments lexer.
 
-Currently only Intel syntax is supported for syntax highlighting. If you have your debugger configured to generate AT&T syntax, it won't be highlighted. This will be addressed in future.
-
 ### Usage
 
     usage: voltron view disasm [-h] [--show-header] [--hide-header]
