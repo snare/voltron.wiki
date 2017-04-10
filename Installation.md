@@ -4,9 +4,13 @@ To install with the install script, download the source and run it from the root
 
     $ ./install.sh
 
-If you'd rather install to the user `site-packages` directory, pass the `-u` flag:
+If you'd rather install to the system `site-packages` directory, pass the `-s` flag:
 
-    $ ./install.sh -u
+    $ ./install.sh -s
+
+You can also install into a Python virtual environment for LLDB:
+
+    $ ./install.sh -v /path/to/venv -b lldb
 
 This install script should cover the vast majority of use cases, but if it fails to install properly on your system (or you'd rather install manually) the following instructions are provided for each platform.
 
